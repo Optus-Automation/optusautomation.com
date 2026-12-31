@@ -1,0 +1,159 @@
+/* Brand: change colours, fonts and logo files here and the whole site follows. */
+:root{
+  --blue:#0057B8; --yellow:#F5C542; --ink:#1F2937; --paper:#ffffff; --snow:#F9FAFB; --mist:#D5E5F5; --line:#9dbbdc;
+  --head:"Space Grotesk","Avenir Next",Arial,sans-serif; --body:Inter,"Helvetica Neue",Arial,sans-serif;
+}
+@font-face{font-family:"Space Grotesk";src:url(space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body)}
+h1,h2,h3,.big{font-family:var(--head);font-weight:600;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--blue)}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:20px;padding-right:20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--yellow);color:var(--ink);padding:12px 18px;z-index:2}
+.skip:focus{left:0}
+.button{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:600;text-decoration:none;padding:14px 26px}
+.button:hover{background:#ffd766}
+.label{font:600 22px/1.2 var(--head);color:var(--blue);letter-spacing:-.01em}
+
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:14px}
+.brand{display:flex;gap:12px;align-items:center;font:600 20px/1 var(--head);text-decoration:none;color:var(--ink)}
+.brand img{width:44px;height:44px}
+nav{display:flex;flex-wrap:wrap;gap:0 28px}
+nav a{color:inherit;text-decoration:none;font-size:16px;font-weight:500;padding:11px 0;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current]{border-color:var(--yellow)}
+.onblue{background:var(--blue);color:#fff}
+.onblue .brand,.onblue .label{color:#fff}
+
+/* home */
+.intro{display:flex;flex-wrap:wrap;gap:22px 64px;align-items:flex-end;justify-content:space-between;padding-top:28px;padding-bottom:44px}
+.intro h1{flex:1 1 300px;max-width:760px;font-size:40px;line-height:1.03;letter-spacing:-.035em}
+.intro p{flex:0 1 360px;font-size:19px}
+.worlds{display:grid;grid-template-columns:minmax(0,1fr)}
+.world{display:flex;flex-direction:column;color:#fff;text-decoration:none}
+.world img{width:100%;height:400px;object-fit:cover}
+.world div{display:flex;flex-direction:column;gap:10px;padding:24px 24px 32px}
+.world h2{font-size:28px;line-height:1.1}
+.world:hover h2,.world:focus-visible h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.world:focus-visible{outline-offset:-6px;box-shadow:none}
+.many{grid-template-columns:repeat(2,minmax(0,1fr))}
+.many .world img{height:250px}
+.many .world div{padding:18px 16px 24px}
+.many .world h2{font-size:22px}
+.many .world p{font-size:15px;line-height:1.45}
+.many .world:last-child:nth-child(odd){grid-column:span 2;flex-direction:row}
+.many .world:last-child:nth-child(odd) img{width:50%;flex:none}
+.many .world:last-child:nth-child(odd) div{justify-content:flex-end}
+.all{padding-top:26px}
+.how{display:grid;grid-template-columns:minmax(0,1fr);gap:36px 56px;padding-top:64px;padding-bottom:64px}
+.how h2{font-size:25px;line-height:1.15;margin-bottom:10px}
+.studio .wrap{display:flex;flex-wrap:wrap;gap:36px 72px;align-items:center;justify-content:space-between;padding-top:64px;padding-bottom:64px}
+.studio .words{flex:1 1 300px;max-width:620px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.studio h2{font-size:34px;line-height:1.05}
+.studio p{font-size:19px;line-height:1.6}
+.studio img{width:200px;height:200px}
+
+/* channels */
+.title{padding-top:40px;padding-bottom:56px}
+.title h1{font-size:40px;line-height:1.05;max-width:800px}
+.title p{font-size:19px;max-width:620px;margin-top:18px}
+.jump{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:20px}
+.jump a{color:inherit;font-weight:600;padding:10px 0;text-underline-offset:5px}
+.channel{color:#fff}
+.channel img{width:100%;height:380px;object-fit:cover}
+.channel .words{display:flex;flex-direction:column;gap:18px;align-items:flex-start;padding:36px 20px 48px;max-width:640px}
+.channel h2{font-size:36px;line-height:1.05}
+.channel p{font-size:19px}
+.channel .q{font:500 25px/1.25 var(--head);letter-spacing:-.01em}
+.soon{font-weight:600;border:2px solid #fff;padding:10px 18px}
+
+/* about */
+.mission{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:center;padding-top:44px;padding-bottom:72px}
+.mission .words{flex:1 1 300px}
+.mission .big{font-size:31px;line-height:1.14;margin-top:20px}
+.mission img{width:220px;height:220px}
+.block{padding-top:64px;padding-bottom:64px}
+.vision{font-weight:500;font-size:26px;line-height:1.26;max-width:980px;margin-top:18px}
+.mist{background:var(--mist)}
+.values{display:grid;grid-template-columns:minmax(0,1fr);gap:24px 72px}
+.values ul{margin:0;padding:0;list-style:none}
+.values li{font:600 26px/1.15 var(--head);letter-spacing:-.02em;padding:17px 0;border-top:1px solid var(--line)}
+
+/* founders */
+.people{display:grid;grid-template-columns:minmax(0,1fr)}
+.people section{display:flex;flex-direction:column;gap:16px;padding:44px 20px 56px}
+.people h2{font-size:32px;line-height:1.05}
+.people .role{font-weight:600}
+.people .big{font-size:27px;line-height:1.2;margin:14px 0 6px}
+.people p{max-width:520px}
+.next{font-size:34px;line-height:1.1}
+
+/* contact */
+.title .writeto{max-width:none}
+.write{font:600 21px/1.2 var(--head);letter-spacing:-.02em;overflow-wrap:anywhere;color:#fff;text-underline-offset:8px;text-decoration-thickness:3px;display:inline-block;padding:10px 0}
+
+footer{background:var(--snow);border-top:1px solid #c3d3e4;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px}
+footer div div{display:flex;flex-wrap:wrap;gap:0 26px}
+footer a{color:var(--ink);padding:11px 0}
+
+@media (min-width:640px){
+  .wrap{padding-left:40px;padding-right:40px}
+  .worlds,.many{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .many .world img{height:400px}
+  .many .world h2{font-size:28px}
+  .many .world p{font-size:17px}
+  .many .world div{padding:24px 28px 34px}
+  .how{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .people section{padding:56px 40px 72px}
+  .channel{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
+  .channel img{height:100%;min-height:440px}
+  .channel .words{padding:48px 40px}
+  .write{font-size:34px}
+}
+@media (min-width:1000px){
+  .intro h1{font-size:68px}
+  .intro{padding-bottom:52px}
+  .worlds,.many{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .w3{grid-column:span 3!important}
+  .w4{grid-column:span 4!important}
+  .w6{grid-column:span 6!important}
+  .world img,.many .world img{height:460px;height:clamp(460px,36vw,640px)}
+  /* two in a row: picture beside the words, so the drawing is never cropped hard */
+  .w6{flex-direction:row;align-items:stretch}
+  .worlds .w6 img{width:50%;flex:none}
+  .w6 div{justify-content:flex-end}
+  .many .w3:last-child,.many .w4:last-child{flex-direction:column!important}
+  .many .w3:last-child img,.many .w4:last-child img{width:100%!important}
+  .many .w3:last-child div,.many .w4:last-child div{justify-content:flex-start!important}
+  .how{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:92px;padding-bottom:92px}
+  .studio .wrap{padding-top:80px;padding-bottom:80px}
+  .studio h2{font-size:50px}
+  .studio img{width:260px;height:260px}
+  .title{padding-top:64px;padding-bottom:80px}
+  .title h1{font-size:60px}
+  .channel{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+  .channel img{min-height:500px}
+  .channel .words{padding:56px 72px;max-width:820px}
+  .channel h2{font-size:52px}
+  .channel .q{font-size:32px}
+  .people h2{font-size:44px}
+  .people .big{font-size:36px}
+  .people section{padding:72px 72px 88px max(40px,calc(50vw - 560px))}
+  .people section+section{padding-left:72px}
+  .mission{padding-top:64px;padding-bottom:96px}
+  .mission .big{font-size:50px}
+  .mission img{width:300px;height:300px}
+  .block{padding-top:88px;padding-bottom:88px}
+  .vision{font-size:38px}
+  .values{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+  .values li{font-size:36px}
+  .write{font-size:44px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
