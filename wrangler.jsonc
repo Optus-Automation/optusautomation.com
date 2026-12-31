@@ -1,0 +1,15 @@
+// Cloudflare serves this folder as it is. A merge to main goes live.
+// html_handling "none" keeps every address exactly as written, .html included:
+// Google's sign-in setup for Kosmo points at /kosmo.html and /kosmo-privacy.html.
+{
+  "name": "optusautomation",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "previews": {},
+  "assets": {
+    "directory": ".",
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  }
+}
